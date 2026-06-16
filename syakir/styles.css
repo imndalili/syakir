@@ -1,0 +1,26 @@
+/* Custom neon and hologram styles */
+:root{
+  --neon: rgba(96,165,250,0.15);
+}
+.neon-ring{ box-shadow: 0 0 18px rgba(96,165,250,0.18), inset 0 0 6px rgba(124,58,237,0.08); }
+.neon-btn{ box-shadow: 0 6px 30px rgba(99,102,241,0.12); }
+.hologram{ position:relative; }
+.hologram::after{ content:''; position:absolute; inset:0; background:linear-gradient(120deg, rgba(96,165,250,0.04), rgba(124,58,237,0.03)); pointer-events:none; }
+.typing{ font-family:monospace; color:#9ca3af; }
+.silhouette{ stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2s ease forwards, pulse 2.5s infinite 2s; }
+@keyframes draw{ to{ stroke-dashoffset:0; } }
+@keyframes pulse{ 0%,100%{ opacity:0.85 }50%{ opacity:0.5 } }
+@keyframes loader{ 0%{ transform:translateX(-100%) }100%{ transform:translateX(0) } }
+.animate-loader{ width:0%; animation: loadfill 3s forwards; }
+@keyframes loadfill{ to{ width:100%; } }
+.skill-bar{ width:0%; transition: width 1.4s ease; }
+.glow-hover:hover{ box-shadow: 0 6px 30px rgba(99,102,241,0.12), 0 0 18px rgba(99,102,241,0.08); border-color: rgba(99,102,241,0.25) }
+.badge{ background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); }
+.card img{ transition: transform .4s ease; }
+.card:hover img{ transform: scale(1.03); }
+
+/* particles canvas covers */
+#particles{ position:absolute; left:0; top:0; }
+
+/* Responsive tweaks */
+@media (max-width:640px){ .typing{ font-size:12px } }

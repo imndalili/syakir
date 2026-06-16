@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pilot Profile — Syakir</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05060a] text-white font-sans">
+  <div class="min-h-screen flex flex-col">
+    <header class="p-6 flex items-center justify-between border-b border-gray-800">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-md bg-gradient-to-br from-blue-500 to-sky-300 flex items-center justify-center neon-ring">G</div>
+        <div>
+          <h1 class="text-sm text-gray-400">WELCOME TO MY PILOT PROFILE</h1>
+          <div class="text-xl font-bold tracking-wide">Syakir — Form 3</div>
+        </div>
+      </div>
+      <nav class="space-x-4 text-sm text-gray-300">
+        <a href="#home" class="hover:text-white">Home</a>
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#skills" class="hover:text-white">Skills</a>
+        <a href="#projects" class="hover:text-white">Projects</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- HOME -->
+      <section id="home" class="relative flex items-center justify-center py-20 px-6">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+          <canvas id="particles" class="w-full h-full"></canvas>
+        </div>
+
+        <div class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center z-10">
+          <div class="space-y-4">
+            <div class="text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-sky-300 to-indigo-400">WELCOME TO MY PILOT PROFILE</div>
+            <div class="text-lg text-gray-300">Syakir — Future Engineer | Technology Enthusiast | Gundam Fan</div>
+
+            <div class="mt-6">
+              <button id="startMission" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-lg shadow-lg hover:scale-105 transform transition neon-btn">Start Mission</button>
+            </div>
+
+            <div class="mt-6 text-sm text-gray-400 typing" data-text="HELLO, I AM SYAKIR — PILOT TRAINEE..." ></div>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="w-80 h-80 rounded-xl border border-gray-700 p-6 backdrop-blur-sm bg-[rgba(255,255,255,0.02)] hologram">
+              <!-- Simple Gundam silhouette SVG -->
+              <svg viewBox="0 0 200 200" class="w-full h-full">
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1">
+                    <stop offset="0" stop-color="#60a5fa" />
+                    <stop offset="1" stop-color="#7c3aed" />
+                  </linearGradient>
+                </defs>
+                <g fill="none" stroke="url(#g1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.95">
+                  <path d="M100 10 L118 40 L150 50 L125 80 L140 120 L100 100 L60 120 L75 80 L50 50 L82 40 Z" class="silhouette" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="mt-4 text-xs text-gray-400">Futuristic loading sequence</div>
+            <div class="w-56 h-2 bg-gray-800 rounded mt-2 overflow-hidden"><div id="loader" class="h-full bg-gradient-to-r from-cyan-400 to-indigo-400 animate-loader"></div></div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6 items-start">
+          <div class="md:col-span-2">
+            <h2 class="text-2xl font-bold mb-4">About Me</h2>
+            <p class="text-gray-300 mb-4">Pilot profile card with student details.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">Name</div>
+                <div class="font-semibold">Syakir</div>
+              </div>
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">Age</div>
+                <div class="font-semibold">15</div>
+              </div>
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">School</div>
+                <div class="font-semibold">SMKDARY</div>
+              </div>
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">Hobbies</div>
+                <div class="font-semibold">Main game: ML</div>
+              </div>
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">Favorite Subject</div>
+                <div class="font-semibold">Bahasa Arab</div>
+              </div>
+              <div class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+                <div class="text-sm text-gray-400">Future Dream</div>
+                <div class="font-semibold">Cikgu (Teacher)</div>
+              </div>
+            </div>
+
+          </div>
+
+          <aside class="p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.02)]">
+            <div class="text-sm text-gray-400">Pilot Info Card</div>
+            <div class="mt-2 font-semibold">Pilot Level: Trainee</div>
+            <div class="text-xs text-gray-400 mt-4">Career Display</div>
+            <div class="mt-3 flex gap-2">
+              <div class="w-10 h-10 rounded bg-blue-600/30 flex items-center justify-center">⚙️</div>
+              <div class="w-10 h-10 rounded bg-red-600/30 flex items-center justify-center">🏆</div>
+              <div class="w-10 h-10 rounded bg-sky-600/30 flex items-center justify-center">📚</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-2xl font-bold mb-4">Skills</h2>
+          <p class="text-gray-400 mb-6">System diagnostics style skill bars.</p>
+
+          <div class="space-y-4">
+            <div class="skill-card p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+              <div class="flex justify-between text-sm text-gray-300 mb-2"><span>Mathematics</span><span>85%</span></div>
+              <div class="h-3 bg-gray-800 rounded overflow-hidden"><div class="h-full bg-gradient-to-r from-blue-400 to-indigo-500 skill-bar" data-value="85"></div></div>
+            </div>
+
+            <div class="skill-card p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+              <div class="flex justify-between text-sm text-gray-300 mb-2"><span>Science</span><span>78%</span></div>
+              <div class="h-3 bg-gray-800 rounded overflow-hidden"><div class="h-full bg-gradient-to-r from-cyan-400 to-sky-500 skill-bar" data-value="78"></div></div>
+            </div>
+
+            <div class="skill-card p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+              <div class="flex justify-between text-sm text-gray-300 mb-2"><span>ICT</span><span>70%</span></div>
+              <div class="h-3 bg-gray-800 rounded overflow-hidden"><div class="h-full bg-gradient-to-r from-green-400 to-teal-500 skill-bar" data-value="70"></div></div>
+            </div>
+
+            <div class="skill-card p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+              <div class="flex justify-between text-sm text-gray-300 mb-2"><span>Coding Basics</span><span>60%</span></div>
+              <div class="h-3 bg-gray-800 rounded overflow-hidden"><div class="h-full bg-gradient-to-r from-pink-400 to-rose-500 skill-bar" data-value="60"></div></div>
+            </div>
+
+            <div class="skill-card p-4 rounded-lg border border-gray-700 bg-[rgba(255,255,255,0.01)]">
+              <div class="flex justify-between text-sm text-gray-300 mb-2"><span>Teamwork & Communication</span><span>80%</span></div>
+              <div class="h-3 bg-gray-800 rounded overflow-hidden"><div class="h-full bg-gradient-to-r from-yellow-400 to-orange-500 skill-bar" data-value="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section id="achievements" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-2xl font-bold mb-4">Achievements</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="badge p-4 rounded-lg border border-gray-700 text-center">🏆<div class="text-sm mt-2">Competition</div></div>
+            <div class="badge p-4 rounded-lg border border-gray-700 text-center">⚽<div class="text-sm mt-2">Sports</div></div>
+            <div class="badge p-4 rounded-lg border border-gray-700 text-center">📚<div class="text-sm mt-2">Clubs</div></div>
+            <div class="badge p-4 rounded-lg border border-gray-700 text-center">🎖️<div class="text-sm mt-2">Awards</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-2xl font-bold mb-4">Gallery</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="card rounded-lg overflow-hidden border border-gray-700 bg-[rgba(255,255,255,0.01)]"><img src="https://images.unsplash.com/photo-1526318472351-c75fcf0701b8?w=800&q=60" alt="school" class="w-full h-40 object-cover"></div>
+            <div class="card rounded-lg overflow-hidden border border-gray-700 bg-[rgba(255,255,255,0.01)]"><img src="https://images.unsplash.com/photo-1556012018-2b6a7a4e6aeb?w=800&q=60" alt="project" class="w-full h-40 object-cover"></div>
+            <div class="card rounded-lg overflow-hidden border border-gray-700 bg-[rgba(255,255,255,0.01)]"><img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?w=800&q=60" alt="drawing" class="w-full h-40 object-cover"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-2xl font-bold mb-4">Projects</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="project p-4 rounded-lg border border-gray-700 hover:shadow-lg transition transform hover:-translate-y-1 glow-hover">
+              <div class="font-semibold">Scratch Game</div>
+              <div class="text-sm text-gray-400">Simple interactive game made with Scratch.</div>
+            </div>
+
+            <div class="project p-4 rounded-lg border border-gray-700 hover:shadow-lg transition transform hover:-translate-y-1 glow-hover">
+              <div class="font-semibold">Science Project</div>
+              <div class="text-sm text-gray-400">Volcano model and experiment notes.</div>
+            </div>
+
+            <div class="project p-4 rounded-lg border border-gray-700 hover:shadow-lg transition transform hover:-translate-y-1 glow-hover">
+              <div class="font-semibold">Robotics Activities</div>
+              <div class="text-sm text-gray-400">School robotics club participation.</div>
+            </div>
+
+            <div class="project p-4 rounded-lg border border-gray-700 hover:shadow-lg transition transform hover:-translate-y-1 glow-hover">
+              <div class="font-semibold">Class Assignments</div>
+              <div class="text-sm text-gray-400">Projects and assignments showcase.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-2xl mx-auto">
+          <h2 class="text-2xl font-bold mb-4">Contact</h2>
+          <form id="contactForm" class="space-y-4">
+            <input required name="name" placeholder="Name" class="w-full p-3 rounded bg-[#0b0c10] border border-gray-700" />
+            <input required type="email" name="email" placeholder="Email" class="w-full p-3 rounded bg-[#0b0c10] border border-gray-700" />
+            <textarea required name="message" rows="4" placeholder="Message" class="w-full p-3 rounded bg-[#0b0c10] border border-gray-700"></textarea>
+            <div class="flex justify-end">
+              <button type="submit" class="px-5 py-3 bg-gradient-to-r from-red-500 to-pink-500 rounded neon-btn">SEND TRANSMISSION</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="p-6 text-center text-sm text-gray-500 border-t border-gray-800">Pilot Console — Syakir</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
